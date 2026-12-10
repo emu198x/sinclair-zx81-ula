@@ -23,8 +23,8 @@
 /// Read the keyboard matrix.
 ///
 /// Forty pressure-pad switches in an 8 x 5 matrix, the rows connected through
-/// diodes to address lines A8-A15 — `reference/by-system/sinclair-zx81/`
-/// §5. `addr_high` is the high byte of the port address, selecting rows by
+/// diodes to address lines A8-A15 — Don Thomasson, *The Ins and Outs of the TS1000 & ZX81: A
+/// Hardware Manual* (Melbourne House, 1983), p. 40. `addr_high` is the high byte of the port address, selecting rows by
 /// active-low bits; `rows` is the 8-byte key state with 1 meaning pressed.
 ///
 /// Returns bits 0-4 active low, bits 5-7 set. The ZX80 has the same matrix
