@@ -1,6 +1,6 @@
 [package]
 name = "emu198x-sinclair-zx81-ula"
-description = "Sinclair ZX81 ULA — display, NMI timing, keyboard scan (used by ZX80 too)"
+description = "Sinclair ZX81 ULA keyboard matrix, shared with the ZX80"
 # Independently versioned, not the workspace lockstep version: this is a
 # published crate whose version communicates *its* changes to consumers, so it
 # bumps when it changes rather than on every Emu198x suite release. Started at
